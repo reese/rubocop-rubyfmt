@@ -1,6 +1,6 @@
 # `rubocop-rubyfmt`
 
-[`rubyfmt`](https://github.com/fables-tales/rubyfmt)-compliant Rubocop configuration.
+[`rubyfmt`](https://forge.external.talenet.org/fable/rubyfmt)-compliant Rubocop configuration.
 
 ## Installation
 
